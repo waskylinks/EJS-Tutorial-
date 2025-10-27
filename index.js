@@ -14,13 +14,13 @@ app.set('views', path.join(__dirname, 'views'));
 const products = [
     {
         id: 1,
-        title: 'product 1'
+        title: 'Tuwo'
     },{
         id: 2,
-        title: 'product 2'
+        title: 'Beans'
     },{
         id: 3,
-        title: 'product 3'
+        title: 'Rice'
     },
 ]
 
