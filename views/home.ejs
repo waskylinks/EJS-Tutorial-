@@ -6,5 +6,9 @@
 <label>Lists of products</label>
 
 <ul>
-
+    <% products.forEach(product => {
+        %>
+        <li> <%= product.title %> </li>
+        <%
+    }) %>
 </ul>
